@@ -1,16 +1,16 @@
 <!doctype html><html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex, nofollow"><title>Lưu Group Zalo lớp về laptop bằng Claude</title>
 <style>*{box-sizing:border-box}body{margin:0;background:#eef2f7;color:#0B1F3A;font:16px/1.55 Arial,sans-serif}main{max-width:760px;margin:auto;padding:16px}
-header{background:#0B1F3A;color:#fff;border-radius:12px;padding:18px}header small{color:#00C2FF;font-weight:700}h1{font-size:23px;line-height:1.3;margin:6px 0 0}
-.strip{height:5px;background:linear-gradient(90deg,#0B1F3A 64%,#00C2FF 0 76%,#00D68F 0 88%,#FF6B1A 0)}
+header{background:#fff;color:#0B1F3A;border-radius:12px;padding:18px}.logo img{width:190px;max-width:60%;display:block;margin-bottom:8px}h1{font-size:23px;line-height:1.3;margin:6px 0 0}
+.strip{height:5px;background:linear-gradient(90deg,#2E7AC0 65%,#F96638 65%)}
 section{background:#fff;border-radius:12px;padding:16px;margin-top:14px}h2{font-size:18px;margin:0 0 8px}ol,ul{padding-left:22px;margin:0}
-button{display:block;width:100%;background:#FF6B1A;color:#0B1F3A;border:0;border-radius:10px;padding:15px;font:700 18px Arial;cursor:pointer;margin:6px 0}
+button{display:block;width:100%;background:#F96638;color:#0B1F3A;border:0;border-radius:10px;padding:15px;font:700 18px Arial;cursor:pointer;margin:6px 0}
 pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#f4f6fa;border:1px solid #d5dde8;border-radius:8px;padding:12px;font:13.5px/1.5 Consolas,monospace;max-height:420px;overflow:auto}
 footer{text-align:center;font-size:13px;padding:16px}</style></head><body><main>
-<header><small>IATC · HỌC VIỆN ALM</small><h1>Lưu Group Zalo lớp học về laptop cùng Claude</h1></header><div class="strip"></div>
+<header><div class="logo"><img src="../guide/logo.png" alt="SmartPro"></div><h1>Lưu Group Zalo lớp học về laptop cùng Claude</h1></header><div class="strip"></div>
 <section><h2>Cần chuẩn bị</h2><ul><li>Laptop Windows hoặc Mac</li><li>Tài khoản Claude Pro trở lên</li><li>Google Chrome (không dùng Cốc Cốc) và tiện ích Claude in Chrome</li><li>Ứng dụng Claude Desktop</li><li>Zalo trên điện thoại để quét QR đăng nhập Zalo Web</li></ul><p>Chưa có đủ cũng không sao, Claude sẽ hỏi và hướng dẫn từng bước.</p></section>
 <section><h2>3 bước</h2><ol><li>Bấm nút cam bên dưới để chép.</li><li>Mở Claude Desktop trên laptop, dán vào ô chat, gửi.</li><li>Trả lời từng câu hỏi của Claude.</li></ol>
 <button data-t="p">📋 Chép Master Prompt</button><pre id="p"># MASTER PROMPT – LƯU NỘI DUNG GROUP ZALO LỚP HỌC VỀ LAPTOP
-(Trung tâm AI Công nghiệp IATC – Học viện ALM)
+(SmartPro)
 
 Bạn hãy đóng vai tổ chuyên gia gồm: (1) chuyên gia Claude in Chrome, (2) chuyên gia Zalo Web và quản lý tệp trên Windows/macOS, (3) giảng viên hướng dẫn người lớn mới dùng AI, (4) chuyên gia bảo mật và quyền riêng tư, (5) chuyên gia làm báo cáo PDF và Skill.
 
@@ -80,7 +80,7 @@ Bây giờ hãy chào tôi, nói ngắn gọn 5 giai đoạn, rồi hỏi câu 1
 3. Mở ứng dụng Claude Desktop (tài khoản Pro) trên laptop, dán vào, gửi.
 4. Trả lời từng câu Claude hỏi.
 Xong việc, Anh/Chị gửi file Skill cho Thầy Long để Thầy góp ý nhé. Nên làm sớm vì ảnh, file trên Zalo có thể hết hạn.</pre><button data-t="z">📋 Chép tin nhắn Zalo</button></section>
-<footer>Tiến bộ mỗi ngày · #KeepRising<br>iatcvn.com · hcm@iatcvn.com · 038 997 3818</footer></main>
+<footer>SmartPro</footer></main>
 <script>document.querySelectorAll('button[data-t]').forEach(b=>b.onclick=async()=>{const e=document.getElementById(b.dataset.t),t=e.textContent,o=b.textContent;let ok=false;
 try{await navigator.clipboard.writeText(t);ok=true}catch(_){const r=document.createRange();r.selectNodeContents(e);const s=getSelection();s.removeAllRanges();s.addRange(r);try{ok=document.execCommand('copy')}catch(_){}}
 b.textContent=ok?'✅ Đã chép':'Hãy bôi đen và chép thủ công';setTimeout(()=>b.textContent=o,2500)})</script></body></html>
